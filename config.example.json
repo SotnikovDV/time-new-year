@@ -1,0 +1,24 @@
+{
+  "server": {
+    "port": 3000
+  },
+  "photos": {
+    "basePath": "public/photos",
+    "slideshowInterval": 5000,
+    "playVideoFullLength": false
+  },
+  "_comment_photos_playVideoFullLength": "Если true, видео в слайд-шоу воспроизводится полностью до конца. Если false, видео показывается только на время, указанное в slideshowInterval.",
+  "_comment_photos_basePath": "Может быть относительным (например: 'public/photos') или абсолютным (например: '/volume2/photo/FamilyPhoto/2025'). Если путь начинается с '/', это абсолютный путь на сервере.",
+  "background": {
+    "video": "red-square-video.mp4",
+    "image": "red-square.jpg",
+    "snow": false
+  },
+  "clock": {
+    "showAnalogClock": true,
+    "showDigitalClock": true,
+    "dial": "kuranti.png"
+  },
+  "_comment_clock_dial": "Имя файла изображения циферблата аналоговых часов из папки public"
+}
+

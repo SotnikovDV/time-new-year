@@ -1,0 +1,10 @@
+node_modules/
+.env
+.DS_Store
+*.log
+npm-debug.log*
+config.json
+public/photos/
+deploy.bat
+PUBLISH_CHECK.md
+GITHUB_PUBLISH.md
